@@ -1,0 +1,266 @@
+/* AO3 Reader — Injected CSS */
+
+/* ─── CSS Variables (dark default, overridden by inject.js) ─── */
+:root {
+  --ao3r-bg:     #0f0f1a;
+  --ao3r-bg2:    #1a1a2e;
+  --ao3r-bg3:    #252540;
+  --ao3r-text:   #e8e8f0;
+  --ao3r-text2:  #b0b0c8;
+  --ao3r-muted:  #6a6a88;
+  --ao3r-accent: #8b7cf8;
+  --ao3r-border: #2a2a45;
+  --ao3r-link:   #a899ff;
+  --ao3r-font-size:   18px;
+  --ao3r-line-height: 1.85;
+  --ao3r-font:   'Georgia', serif;
+}
+
+/* ════════════════════════════════════════
+   SITE-WIDE: только цвета
+   ════════════════════════════════════════ */
+
+html, body {
+  background-color: var(--ao3r-bg) !important;
+  color: var(--ao3r-text) !important;
+  padding-bottom: 80px !important;
+}
+
+/* Header — base */
+#header { background-color: var(--ao3r-bg2) !important; box-shadow: none !important; border-color: var(--ao3r-border) !important; }
+
+/* Header navigation */
+#header nav,
+#header nav ul,
+#header nav li,
+#header nav a,
+#header ul.primary.navigation.actions,
+#header ul.primary.navigation.actions li,
+#header ul.primary.navigation.actions a,
+#header ul.navigation,
+#header ul.navigation li,
+#header ul.navigation a,
+#header ul.actions,
+#header ul.actions li,
+#header ul.actions a {
+  background-color: var(--ao3r-bg2) !important;
+  background-image: none !important;
+  color: var(--ao3r-text2) !important;
+  border-color: var(--ao3r-border) !important;
+  box-shadow: none !important;
+}
+#header nav a:hover,
+#header ul.primary.navigation.actions a:hover,
+#header ul.navigation a:hover,
+#header ul.actions a:hover { color: var(--ao3r-accent) !important; background-color: var(--ao3r-bg3) !important; }
+
+/* Nav dropdown menus (Fandoms, Browse, Search, About) */
+#header li.dropdown ul.menu,
+#header li.dropdown ul.menu li {
+  background-color: var(--ao3r-bg2) !important;
+  background-image: none !important;
+  border-color: var(--ao3r-border) !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4) !important;
+}
+#header li.dropdown ul.menu a {
+  background-color: var(--ao3r-bg2) !important;
+  background-image: none !important;
+  color: var(--ao3r-text2) !important;
+}
+#header li.dropdown ul.menu a:hover {
+  background-color: var(--ao3r-bg3) !important;
+  color: var(--ao3r-accent) !important;
+}
+
+/* Login dropdown */
+#login, #login.dropdown, #small_login {
+  background-color: var(--ao3r-bg2) !important;
+  border-color: var(--ao3r-border) !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4) !important;
+}
+#small_login label, #small_login dt, #small_login dd,
+#small_login p, #small_login .action {
+  color: var(--ao3r-text2) !important;
+  background-color: transparent !important;
+}
+#small_login input[type=text],
+#small_login input[type=password] {
+  background-color: var(--ao3r-bg) !important;
+  color: var(--ao3r-text) !important;
+  border: 1px solid var(--ao3r-border) !important;
+}
+#small_login input[type=submit] {
+  background-color: var(--ao3r-link) !important;
+  color: #fff !important;
+  border: none !important;
+}
+#small_login ul.footnote.actions a {
+  color: var(--ao3r-link) !important;
+}
+#header .icon a, #header h1 a { color: var(--ao3r-link) !important; }
+#header .greeting, #header .greeting a { color: var(--ao3r-text2) !important; }
+#header .search input[type=text], #header input[type=search] {
+  background: var(--ao3r-bg) !important;
+  color: var(--ao3r-text) !important;
+  border: 1px solid var(--ao3r-border) !important;
+}
+#header .search input[type=submit], #search input[type=submit] {
+  background: var(--ao3r-link) !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+/* Footer navigation — ul.navigation.actions */
+#footer { background-color: var(--ao3r-bg2) !important; border-color: var(--ao3r-border) !important; color: var(--ao3r-muted) !important; }
+#footer ul.navigation.actions,
+#footer ul.navigation.actions li,
+#footer ul.navigation.actions a,
+#footer .navigation.actions,
+#footer .navigation.actions li,
+#footer .navigation.actions a {
+  background-color: var(--ao3r-bg2) !important;
+  background-image: none !important;
+  color: var(--ao3r-muted) !important;
+  border-color: var(--ao3r-border) !important;
+}
+#footer a { color: var(--ao3r-muted) !important; }
+
+
+/* Page background */
+#outer, #inner, #main, .wrapper, #content, #dashboard { background-color: var(--ao3r-bg) !important; }
+
+/* Links */
+a, a:link, a:visited { color: var(--ao3r-link) !important; text-decoration: none !important; }
+a:hover { opacity: 0.8 !important; }
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 { color: var(--ao3r-text) !important; }
+
+/* Sidebar, modules, panels */
+#sidebar, .module, .listbox, .filters, .group { background-color: var(--ao3r-bg2) !important; border-color: var(--ao3r-border) !important; color: var(--ao3r-text2) !important; }
+.module h3, .module h4, .listbox h4 { color: var(--ao3r-text) !important; background-color: var(--ao3r-bg2) !important; }
+.listbox li, .listbox a { color: var(--ao3r-text2) !important; background-color: transparent !important; }
+.listbox .index li { border-color: var(--ao3r-border) !important; }
+
+/* Fieldsets */
+fieldset { background-color: var(--ao3r-bg2) !important; border-color: var(--ao3r-border) !important; color: var(--ao3r-text2) !important; }
+fieldset legend { color: var(--ao3r-text) !important; background-color: var(--ao3r-bg2) !important; }
+
+/* Forms */
+input, select, textarea { background-color: var(--ao3r-bg2) !important; color: var(--ao3r-text) !important; border-color: var(--ao3r-border) !important; }
+.button, button, input[type=submit] {
+  background-color: var(--ao3r-bg3) !important;
+  color: var(--ao3r-text) !important;
+  border: 1px solid var(--ao3r-border) !important;
+}
+.button:hover, button:hover, input[type=submit]:hover {
+  border-color: var(--ao3r-accent) !important;
+  color: var(--ao3r-accent) !important;
+}
+
+/* Tables */
+table, td { background-color: var(--ao3r-bg) !important; color: var(--ao3r-text) !important; border-color: var(--ao3r-border) !important; }
+th { background-color: var(--ao3r-bg2) !important; color: var(--ao3r-text2) !important; }
+
+/* Work blurb cards */
+.work.blurb { background-color: var(--ao3r-bg2) !important; border-color: var(--ao3r-border) !important; color: var(--ao3r-text) !important; }
+.work.blurb .heading a, .work.blurb h4 a { color: var(--ao3r-accent) !important; }
+.work.blurb .tags .tag { background-color: var(--ao3r-bg3) !important; border-color: var(--ao3r-border) !important; color: var(--ao3r-text2) !important; }
+
+/* Work metadata */
+.work.meta, .work.meta.group, #workmeta { background-color: var(--ao3r-bg2) !important; border-color: var(--ao3r-border) !important; color: var(--ao3r-text2) !important; }
+.work.meta dt, .work.meta.group dt { color: var(--ao3r-muted) !important; }
+.work.meta dd, .work.meta.group dd { color: var(--ao3r-text2) !important; }
+
+/* Chapter navigation */
+.chapter.navigation, .work.navigation { background-color: var(--ao3r-bg2) !important; border-color: var(--ao3r-border) !important; }
+.chapter.navigation a, .work.navigation a { color: var(--ao3r-accent) !important; border-color: var(--ao3r-border) !important; background-color: var(--ao3r-bg3) !important; }
+
+/* Pagination — ol.pagination.actions.pagy */
+ol.pagination.actions.pagy {
+  background-color: transparent !important;
+}
+ol.pagination.actions.pagy li {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+ol.pagination.actions.pagy li a {
+  background-color: var(--ao3r-bg3) !important;
+  background-image: none !important;
+  color: var(--ao3r-text2) !important;
+  border: 1px solid var(--ao3r-border) !important;
+}
+ol.pagination.actions.pagy li a:hover {
+  color: var(--ao3r-accent) !important;
+  border-color: var(--ao3r-accent) !important;
+}
+ol.pagination.actions.pagy a.current,
+ol.pagination.actions.pagy a[aria-current="page"] {
+  background-color: var(--ao3r-accent) !important;
+  color: #fff !important;
+  border-color: var(--ao3r-accent) !important;
+}
+ol.pagination.actions.pagy span.disabled,
+ol.pagination.actions.pagy span.gap {
+  background-color: var(--ao3r-bg2) !important;
+  background-image: none !important;
+  color: var(--ao3r-muted) !important;
+  border: 1px solid var(--ao3r-border) !important;
+}
+
+/* Author/end notes */
+.notes.module, .end.notes { background-color: var(--ao3r-bg3) !important; border-color: var(--ao3r-border) !important; }
+.notes.module h3, .end.notes h3 { color: var(--ao3r-accent) !important; }
+
+/* ════════════════════════════════════════
+   WORKSKIN: шрифт, размер, межстрочный
+   ════════════════════════════════════════ */
+
+#workskin {
+  font-family: var(--ao3r-font) !important;
+  font-size: var(--ao3r-font-size) !important;
+  line-height: var(--ao3r-line-height) !important;
+  color: var(--ao3r-text) !important;
+}
+
+#workskin p,
+#workskin .userstuff p {
+  font-family: var(--ao3r-font) !important;
+  font-size: var(--ao3r-font-size) !important;
+  line-height: var(--ao3r-line-height) !important;
+  color: var(--ao3r-text) !important;
+  margin-bottom: 1.3em !important;
+}
+
+#workskin h1, #workskin h2, #workskin h3,
+#workskin h4, #workskin h5, #workskin h6 {
+  font-family: var(--ao3r-font) !important;
+  color: var(--ao3r-text) !important;
+}
+
+#workskin em, #workskin i { font-style: italic !important; color: var(--ao3r-text) !important; }
+#workskin strong, #workskin b { font-weight: 700 !important; color: var(--ao3r-text) !important; }
+
+#workskin blockquote {
+  border-left: 3px solid var(--ao3r-accent) !important;
+  padding: 0.6em 1em !important;
+  background-color: var(--ao3r-bg2) !important;
+  color: var(--ao3r-text2) !important;
+  font-style: italic !important;
+}
+
+#workskin hr {
+  border: none !important;
+  height: 1px !important;
+  background: linear-gradient(to right, transparent, var(--ao3r-border), transparent) !important;
+  margin: 2em auto !important;
+  max-width: 200px !important;
+}
+
+/* Toast fade-in */
+@keyframes ao3r-fadein { from { opacity: 0; transform: translateX(-50%) translateY(8px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+
+/* Translated paragraph */
+.ao3r-translated { border-left: 2px solid var(--ao3r-accent) !important; padding-left: 12px !important; margin-left: -14px !important; }
+.ao3r-translated-text { color: var(--ao3r-text) !important; font-style: normal !important; }
+.ao3r-highlight { background: rgba(139,124,248,0.2) !important; border-radius: 2px !important; }
